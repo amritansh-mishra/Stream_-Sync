@@ -1,0 +1,3 @@
+- apps/api/src (backend server)
+- apps/worker/src (Background jobs / async processing)
+- apps/web(frontend app)
